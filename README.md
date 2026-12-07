@@ -132,11 +132,11 @@ This project's development has been supported by the following organizations:
 
 ## TODO
 
-- Integrate with [oneiromancer](https://github.com/0xdea/oneiromancer).
 - Allow users to choose to process string cross-references even if the decompiler is unavailable.
-- Allow choosing which architecture to analyze in universal (fat) Mach-O binaries, since IDA picks one in batch mode
-  (e.g., IDA 9.5 picks arm64e where IDA 9.4 picked x86_64).
-- Support IDA 9.5's synthetic strings (e.g., strings built on the stack), which don't exist in the binary's bytes.
 - Implement serialized output to facilitate automated parsing and analysis.
-- Consider integrating [proptest](https://proptest-rs.github.io/proptest/intro.html) to complement unit testing.
 - Implement functionality similar to <https://github.com/joxeankoret/idamagicstrings>.
+- Integrate with [oneiromancer](https://github.com/0xdea/oneiromancer).
+- Support IDA 9.5's synthetic strings (e.g., strings built on the stack), which don't exist in the binary's bytes.
+- Allow choosing which architecture to analyze in universal (fat) Mach-O binaries, since IDA picks one in batch mode
+  (blocked by an IDA 9.5 bug, see <https://github.com/idalib-rs/idalib/issues/97>).
+- Consider integrating [proptest](https://proptest-rs.github.io/proptest/intro.html) to complement unit testing.
