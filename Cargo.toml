@@ -31,7 +31,7 @@ anyhow = "1.0"
 idalib-build = "0.11.1"
 
 [dev-dependencies]
-walkdir = "2.5"
+walkdir = "3.0"
 
 # [patch.crates-io]
 # haruspex = { git = "https://github.com/0xdea/haruspex", branch = "master" }
